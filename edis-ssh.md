@@ -4,19 +4,17 @@ Follow these steps to sign in to a Linux VPS with a password. You can connect fr
 
 ## Before you begin
 
-1. Make sure your VPS is running and SSH access is enabled.
-
-2. Have the following information ready:
+Make sure your VPS is running, SSH access is enabled, and have the following information ready:
 
 | Required info | Example |
-|---|---|
+|:---|---|
 | VPS public IPv4 address | `192.0.2.10` |
 | Username | `root` |
 | VPS password | Your current login password |
 | SSH port | `22` (default) |
 
-> **Notes**
->
+> ⚠️ **Notes**
+> 
 > - The IP address used in this guide is for demonstration purposes only.
 > - You can find your initial login details in the [welcome email](https://docs.edisglobal.com/getting-started/check-your-inbox) you received after purchasing your VPS.
 
@@ -28,7 +26,7 @@ Follow these steps to sign in to a Linux VPS with a password. You can connect fr
 Open a terminal application on your local computer.
 
 | Operating system | Instruction |
-| --- | --- |
+| :--- | --- |
 | Windows | Open **Start**, search for **PowerShell**, and press **Enter**. |
 | macOS | Press **Command + Space**, type `Terminal`, and press **Return**. |
 | Linux | Open the applications menu and launch **Terminal** or **Console**. |
