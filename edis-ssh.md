@@ -2,6 +2,25 @@
 
 Follow these steps to sign in to a Linux VPS with a password. You can connect from Windows, macOS, or Linux.
 
+## How your first SSH session works
+
+You type commands in a terminal on your computer. Once you sign in, the VPS runs those commands and sends the results back to your terminal.
+
+```mermaid
+sequenceDiagram
+    participant PC as Your computer
+    participant VPS as Linux VPS
+    PC->>VPS: Start an SSH connection
+    VPS-->>PC: Present the server’s host key
+    Note over PC: Verify the fingerprint via VNC
+    PC->>VPS: Send password over encrypted SSH
+    VPS-->>PC: Open a shell after successful login
+    PC->>VPS: Run hostname
+    VPS-->>PC: Return the server’s name
+    PC->>VPS: Run exit
+    Note over VPS: The VPS keeps running
+```
+
 ## Before you begin
 
 Make sure your VPS is running, SSH access is enabled, and have the following information ready:
