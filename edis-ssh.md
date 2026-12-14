@@ -1,6 +1,6 @@
 # Connect to your remote VPS via SSH
 
-Use your Linux username and password to sign in from Windows, macOS, or Linux.
+Follow this guide to sign in to your VPS via SSH. You can connect from Windows, macOS, or Linux.
 
 <details><summary><h2>:page_facing_up: How an SSH session works</h2></summary>
     
