@@ -2,7 +2,7 @@
 
 Follow this guide to sign in to your VPS via SSH. You can connect from Windows, macOS, or Linux.
 
-<details><summary><h2>:page_facing_up: How an SSH session works</h2></summary>
+<details><summary><h2>:page_facing_up: How an SSH session works (diagram)</h2></summary>
     
 ```mermaid
 sequenceDiagram
