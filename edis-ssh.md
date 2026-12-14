@@ -64,7 +64,7 @@ Are you sure you want to continue connecting (yes/no/[fingerprint])?
 
 ## 3. Sign in
 
-Type your Linux account password and press **Enter**. No characters appear as you type.
+Type your VPS password and press **Enter**. No characters appear as you type.
 
 ```text
 root@remote-host's password:
