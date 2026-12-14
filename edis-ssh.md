@@ -86,6 +86,8 @@ When you’re finished, type `exit` and press **Enter**. Your local prompt retur
 
 ## Verify the SSH host key
 
+Use this procedure to verify the server’s identity when connecting for the first time or when SSH warns that its host key has changed.
+
 1. Open the [VNC console](https://docs.edisglobal.com/vps-management/enable-vnc-server) for the VPS you’re connecting to in a separate window. If prompted, log in using your VPS username and password.
 
 2. In the SSH message on your local computer, identify the type of the key presented by the server, such as ED25519, RSA, or ECDSA. Use the type associated with the new fingerprint, which may differ from the old saved key’s type.
