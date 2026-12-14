@@ -19,9 +19,9 @@ sequenceDiagram
     Note over VPS: The VPS keeps running
 ```
 
-</details>
+[Troubleshooting](#troubleshooting)
 
-[How an SSH session works](#how-an-ssh-session-works) · [Troubleshooting](#troubleshooting)
+</details>
 
 ## Before you begin
 
@@ -31,21 +31,23 @@ Check your [welcome email](https://docs.edisglobal.com/getting-started/check-you
 
 ## 1. Start the connection
 
-On your computer, open **PowerShell** (Windows) or **Terminal** (macOS or Linux), and run the below command. In every example, replace `root` with your Linux username and `192.0.2.10` with your VPS’s public IPv4 address.
+On your local computer, open terminal (**PowerShell** on Windows or **Terminal**  on macOS or Linux), and run the below command.
+
+In every example, replace `root` with your valid VPS username and `remote-host` with your VPS’s public IPv4 address, e.g. `192.0.2.10`.
 
 ```bash
-ssh root@192.0.2.10
+ssh root@remote-host
 ```
 
 If using a custom SSH port, run the following command instead. Replace `2222` with your port.
 
 ```bash
-ssh -p 2222 root@192.0.2.10`
+ssh -p 2222 root@remote-host`
 ```
 
 ## 2. Verify the server identity
 
-If you already see a password prompt, [sign in](#3-sign-in). On your first connection, expect a prompt like the following:
+If you already see a password prompt, [sign in](#3-sign-in). On your first connection, expect a prompt similar to the following:
 
 ```text
 ED25519 key fingerprint is SHA256:...
@@ -65,7 +67,7 @@ Are you sure you want to continue connecting (yes/no/[fingerprint])?
 Type your Linux account password and press **Enter**. No characters appear as you type.
 
 ```text
-root@192.0.2.10's password:
+root@remote-host's password:
 ```
 
 A prompt such as `root@vps:~#` means you’re connected. Commands now run on the VPS. To display the server’s name, run `hostname`.
@@ -82,13 +84,13 @@ When you’re finished, type `exit` and press **Enter**. Your local prompt retur
 
 3. Run the matching command in the **VNC console**. Omit `sudo` if you’re signed in as `root`.
 
-| Key type | VNC command |
-| --- | --- |
-| ED25519 | `sudo ssh-keygen -lf /etc/ssh/ssh_host_ed25519_key.pub` |
-| RSA | `sudo ssh-keygen -lf /etc/ssh/ssh_host_rsa_key.pub` |
-| ECDSA | `sudo ssh-keygen -lf /etc/ssh/ssh_host_ecdsa_key.pub` |
+    | Key type | VNC command |
+    | --- | --- |
+    | ED25519 | `sudo ssh-keygen -lf /etc/ssh/ssh_host_ed25519_key.pub` |
+    | RSA | `sudo ssh-keygen -lf /etc/ssh/ssh_host_rsa_key.pub` |
+    | ECDSA | `sudo ssh-keygen -lf /etc/ssh/ssh_host_ecdsa_key.pub` |
 
-Compare the key type and **full** `SHA256:` fingerprint in both windows.
+4. Compare the key type and **full** `SHA256:` fingerprint in both windows.
 
 > **Warning:** If either value differs or you can’t verify the key, stop. Do not accept the key or delete saved entries. Check the VPS address and contact support if needed.
 
@@ -120,22 +122,5 @@ Once you’ve confirmed the change, run **one** command on your **local computer
 If the warning names a different `known_hosts` file, add `-f "/path/to/known_hosts"` to the command using the path shown in the warning. See the [OpenSSH manual](https://man.openbsd.org/ssh-keygen).
 
 [Reconnect](#1-start-the-connection). Accept the key only if the fingerprint still matches the one you verified in VNC.
-
-## How an SSH session works
-
-```mermaid
-sequenceDiagram
-    participant PC as Your computer
-    participant VPS as Linux VPS
-    PC->>VPS: Connect via SSH
-    VPS-->>PC: Present host key
-    Note over PC: Verify the fingerprint via VNC
-    PC->>VPS: Sign in over encrypted SSH
-    VPS-->>PC: Open a shell
-    PC->>VPS: Run hostname
-    VPS-->>PC: Return the server name
-    PC->>VPS: Run exit
-    Note over VPS: The VPS keeps running
-```
 
 **Next step:** [Secure your SSH configuration](https://docs.edisglobal.com/getting-started/ssh-security-hardening-guide).
