@@ -25,7 +25,7 @@ sequenceDiagram
     Note over VPS: The VPS keeps running
 ```
 
-# [Troubleshooting](#troubleshooting)
+## [Troubleshooting](#troubleshooting)
 
 </details>
 
