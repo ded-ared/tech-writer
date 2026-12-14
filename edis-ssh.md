@@ -7,7 +7,7 @@ Follow this guide to sign in to your VPS via SSH. You can connect from Windows, 
 ```mermaid
 sequenceDiagram
     participant PC as Your computer
-    participant VPS as Linux VPS
+    participant VPS as Remote VPS
     PC->>VPS: Connect via SSH
     VPS-->>PC: Present host key
     Note over PC: Verify the fingerprint via VNC
