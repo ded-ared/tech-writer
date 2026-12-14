@@ -66,7 +66,7 @@ Leave the prompt open and [verify the fingerprint through VNC](#verify-the-ssh-h
 
 If SSH asks for your password without displaying a host-key confirmation prompt, continue to [step 3](#3-sign-in).
 
-> **⚠️ Warning:**
+> **⚠️ Warning**
 > 
 > If SSH reports **REMOTE HOST IDENTIFICATION HAS CHANGED**, stop and [check why the key changed](#remote-host-identification-has-changed).
 
@@ -100,7 +100,7 @@ When you’re finished, type `exit` and press **Enter**. Your local prompt retur
 
 4. Compare the key type and **full** `SHA256:` fingerprint in both windows.
 
-> **Warning:**
+> **⚠️ Warning**
 > 
 > If either value differs or you can’t verify the key, stop. Do not accept the key or delete saved entries. Check the VPS address and contact support if needed.
 
