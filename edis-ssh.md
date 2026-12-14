@@ -60,11 +60,11 @@ ED25519 key fingerprint is SHA256:...
 Are you sure you want to continue connecting (yes/no/[fingerprint])?
 ```
 
-1. Leave the prompt open and [verify the fingerprint through VNC](#verify-the-ssh-host-key).
+Leave the prompt open and [verify the fingerprint through VNC](#verify-the-ssh-host-key).
 
-2. If it matches, return to your terminal, type `yes`, and press Enter. SSH saves the server’s host key for future connections.
+- If it matches, return to your terminal, type `yes`, and press Enter. SSH saves the server’s host key for future connections.
 
-If SSH asks for your password without displaying this prompt, continue to step 3.
+- If SSH asks for your password without displaying this prompt, continue to step 3.
 
 > **⚠️ Warning:**
 > 
