@@ -2,7 +2,7 @@
 > 
 > This proposed rewrite demonstrates my approach to structure, clarity, and troubleshooting. I have not tested the procedure on an EDIS Global VPS. Before publication, I would validate the steps in a test environment and confirm product-specific details with the team.
 > 
-> The main changes are a numbered connection flow, explicit expected outcomes, and separate sections for host-key verification and troubleshooting. The intro What is a Secure Shell (SSH) is not included.
+> The main changes are a numbered connection flow, explicit expected outcomes, and separate sections for host-key verification and troubleshooting. The intro **What is a Secure Shell (SSH)** is not included.
 > 
 > [Original article](https://docs.edisglobal.com/getting-started/linux-secure-shell-ssh#how-to-use-ssh-to-connect-to-your-remote-vps)
 
