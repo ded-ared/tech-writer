@@ -53,7 +53,7 @@ ssh -p 2222 root@remote-host`
 
 ## 2. Verify the server identity
 
-If you already see a password prompt, [sign in](#3-sign-in). On your first connection, expect a prompt similar to the following:
+On your first connection, SSH asks you to confirm the server’s identity:
 
 ```text
 ED25519 key fingerprint is SHA256:...
@@ -62,7 +62,9 @@ Are you sure you want to continue connecting (yes/no/[fingerprint])?
 
 1. Leave the prompt open and [verify the fingerprint through VNC](#verify-the-ssh-host-key).
 
-2. If it matches, return to your terminal, type `yes`, and press **Enter**. SSH saves the key for future connections.
+2. If it matches, return to your terminal, type `yes`, and press Enter. SSH saves the server’s host key for future connections.
+
+If SSH asks for your password without displaying this prompt, continue to step 3.
 
 > **⚠️ Warning:**
 > 
