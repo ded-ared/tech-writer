@@ -1,3 +1,9 @@
+> # About this sample
+> 
+> This proposed rewrite demonstrates my approach to structure, clarity, and troubleshooting. Since I don't have an opportunity to test the procedure on an EDIS Global VPS, I would validate the steps in a test environment and confirm product-specific details with the team before publication.
+> 
+> The main changes are a numbered connection flow, explicit expected outcomes, and separate sections for host-key verification and troubleshooting.
+
 # Connect to your remote VPS via SSH
 
 Follow this guide to sign in to your VPS via SSH. You can connect from Windows, macOS, or Linux.
